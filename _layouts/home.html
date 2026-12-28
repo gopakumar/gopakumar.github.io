@@ -1,0 +1,30 @@
+---
+layout: default
+---
+<div id="main" class="console-home" role="main">
+  <p class="console-prompt" aria-hidden="true">$ cat README</p>
+  <h1 id="page-title" class="console-title">{{ site.title }}</h1>
+  <p class="console-intro">{{ site.description }}</p>
+  <div class="console-links">
+    {%- for link in site.footer.links %}
+    <a href="{{ link.url }}" rel="nofollow noopener noreferrer">{{ link.label | downcase }}</a>
+    {%- endfor %}
+  </div>
+
+  {{ content }}
+
+  <p class="console-prompt" aria-hidden="true">$ ls -lt posts/</p>
+  <div class="console-list">
+    {%- assign posts = paginator.posts | default: site.posts %}
+    {%- for post in posts %}
+    <article class="console-row">
+      <span class="console-date">{{ post.date | date: "%Y-%m-%d" }}</span>
+      <h2><a href="{{ post.url | relative_url }}" rel="permalink">{{ post.title | escape_once }}</a></h2>
+      <span class="console-topic">{{ post.categories | first | downcase }}</span>
+      <span class="console-read">{% include console-read-time.html content=post.content %}</span>
+    </article>
+    {%- endfor %}
+  </div>
+  {% include paginator.html %}
+  <p class="console-prompt" aria-hidden="true">$ <span class="console-cursor"></span></p>
+</div>

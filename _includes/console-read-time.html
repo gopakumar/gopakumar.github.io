@@ -1,0 +1,4 @@
+{%- assign wpm = site.words_per_minute | default: 200 -%}
+{%- assign words = include.content | strip_html | number_of_words -%}
+{%- assign minutes = words | divided_by: wpm -%}
+{%- if minutes < 1 -%}&lt;1 min{%- else -%}{{ minutes }} min{%- endif -%}

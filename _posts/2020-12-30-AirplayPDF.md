@@ -1,5 +1,5 @@
 ---
-title: "Install a Virutal PDF Airplay Printer"
+title: "Install a Virtual PDF Airplay Printer"
 #description: "Install a Virtual PDF printer in Network, so that you directly save anything from iphone as PDF in network storage"
 header:
   overlay_image: /assets/images/print.jpg

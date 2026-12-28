@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Console skin: light, off-white terminal look
+   ========================================================================== */
+
+/* Type */
+$sans-serif: "Martian Mono", Menlo, Consolas, "Liberation Mono", monospace !default;
+$monospace: "Martian Mono", Menlo, Consolas, "Liberation Mono", monospace !default;
+$caption-font-family: $sans-serif !default;
+
+/* Colors */
+$gray: #5c5347 !default;
+$dark-gray: #3d362d !default;
+$darker-gray: #2b2620 !default;
+$light-gray: #b9ad9b !default;
+$lighter-gray: #e6dece !default;
+
+$background-color: #faf8f3 !default;
+$footer-background-color: #faf8f3 !default;
+$form-background-color: #f1ece1 !default;
+$code-background-color: #f1ece1 !default;
+$code-background-color-dark: #e6dece !default;
+$text-color: #3d362d !default;
+$muted-text-color: #5c5347 !default;
+$border-color: #e6dece !default;
+
+$primary-color: #944c00 !default;
+$info-color: #944c00 !default;
+$focus-color: #944c00 !default;
+
+$link-color: #944c00 !default;
+$link-color-hover: #2b2620 !default;
+$link-color-visited: #944c00 !default;
+$masthead-link-color: #944c00 !default;
+$masthead-link-color-hover: #2b2620 !default;
+
+/* Code highlighting */
+$base00: #f1ece1 !default;
+$base01: #e6dece !default;
+$base02: #dcd2bf !default;
+$base03: #6b6153 !default;
+$base04: #6b6153 !default;
+$base05: #2b2620 !default;
+$base06: #ffd98f !default;
+$base07: #2b2620 !default;
+$base08: #a3261f !default;
+$base09: #944c00 !default;
+$base0a: #7a5200 !default;
+$base0b: #3f6212 !default;
+$base0c: #17606b !default;
+$base0d: #1f4f94 !default;
+$base0e: #7a2f7a !default;
+$base0f: #a3261f !default;
